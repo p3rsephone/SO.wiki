@@ -3,15 +3,15 @@ This project is designed to support the commands:
 
 | Commands     | Brief summary                                                             |
 | ------------ |:------------------------------------------------------------------------------------------:|
-| [`const`](COMMANDS.md#const)      | Appends the argument to the input                                                          | 
-| [`filter`](COMMANDS.md#filter) | Filters the input with a condition given as the argument                                   | 
-| [`window`](COMMANDS.md#window)     | Repeats the input,  with an added column with the result of an operation given as argument | 
-| [`spawn`](COMMANDS.md#spawn)      | Executes a command                                                                         | 
-| [`node`](COMMANDS.md#node)        | Creates a node                                                                             | 
-| [`connect`](COMMANDS.md#connect)     | Connects 2 nodes together                                                                  | 
-| [`disconnect`](COMMANDS.md#disconnect)  | Disconnects 2 nodes that were previously connected                                         | 
-| [`inject`](COMMANDS.md#inject)      | Injects the result of a command to a node                                                  | 
-| [`remove`](COMMANDS.md#remove) | Removes a node from the network                                                            |
+| [`const`](Commands#const)      | Appends the argument to the input                                                          | 
+| [`filter`](Commands#filter) | Filters the input with a condition given as the argument                                   | 
+| [`window`](Commands#window)     | Repeats the input,  with an added column with the result of an operation given as argument | 
+| [`spawn`](Commands#spawn)      | Executes a command                                                                         | 
+| [`node`](Commands#node)        | Creates a node                                                                             | 
+| [`connect`](Commands#connect)     | Connects 2 nodes together                                                                  | 
+| [`disconnect`](Commands#disconnect)  | Disconnects 2 nodes that were previously connected                                         | 
+| [`inject`](Commands#inject)      | Injects the result of a command to a node                                                  | 
+| [`remove`](Commands#remove) | Removes a node from the network                                                            |
 
 ## Const
 This command reproduces the lines, adding a new column with the same value.
@@ -154,4 +154,4 @@ This command removes the node `id`. It is also guaranteed that all of the nodes 
 ```
 remove 2
 ```
-specifies that, following the previous [example](COMMANDS.md#example-5),  node 2 does not exist anymore, and node 1 is now connected to 3 and 5.
+specifies that, following the previous [example](Commands#example-5),  node 2 does not exist anymore, and node 1 is now connected to 3 and 5.
