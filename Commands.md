@@ -14,7 +14,7 @@ This project is designed to support the commands:
 | [`remove`](Commands#remove) | Removes a node from the network                                                            |
 
 ## Const
-This command reproduces the lines, adding a new column with the same value.
+This command reproduces the lines, adding a new column with the `value`.
 
 ### Usage
 `const <value>`
@@ -52,7 +52,7 @@ has the following result:
 | `d:5:z:34` |
 
 ## Window
-This command reproduces all of the lines, adding a new column with the result of an operation that is calculted with the values of a column, amongst several lines. It supports the operators : avg, max, min and sum.
+This command reproduces all of the lines, adding a new column with the result of an operation that is calculted with the values of a `column`, amongst several `lines`. It supports the operators : avg, max, min and sum.
 
 ### Usage
 `window <column> <operator> <number of previous lines>`
@@ -71,7 +71,7 @@ has the following result:
 | `d:5:z:34` | `d:5:z:34:6`| (10+2)/2 = 6 |
 
 ## Spawn
-This command reproduces the lines,  executing the given command to each line, and also adding a new line with the *exit status*. A certain column of the input can also be refered in the command with the `$` sign.
+This command reproduces the lines,  executing the `cmd` to each line, and also adding a new line with the *exit status*. A certain column of the input can also be refered in the command with the `$` sign.
 
 ### Usage
 `spawn <cmd> <args...>`
@@ -96,7 +96,7 @@ Other commands like `cut`, `grep`, `tee`, `echo`, `ls` and some more are also su
 These are the specific commands used to create/remove/connect/disconnect different nodes. They are the commands that the controller can accept.
 
 ## Node
-This command redefines an old node or adds a new one to the network. It has an id for later mentioning, and it executes a given command.
+This command redefines an old node or adds a new one to the network. It has an `id` for later mentioning, and it executes a `cmd`.
 
 ### Usage
 `node <id> <cmd> <args...>`
@@ -133,7 +133,7 @@ disconnect 2 3
 specifies that nodes 2 and 3 are no more connected.
 
 ## Inject
-This command injects the output of `cmd` with the argument list `args` , to the input of the node `id`. It is normally used when the network is already established, and it opens a new terminal where the user can enter as many lines of input as he whishes.
+This command injects the output of `cmd` with the argument list `args` , to the input of the node `id`. It is normally used when the network is already established, and it opens a new terminal where you can enter as many lines of input as you whish.
 
 ### Usage
 `inject <id> <cmd> <args...>`
