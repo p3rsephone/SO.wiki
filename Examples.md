@@ -135,3 +135,4 @@ Rafael_Oliveira:3:6:Aluno:Notas:(...):10:NaoPassou:Fim
 Filipa_Cunha:3:9:Aluno:Notas:(...):NaoPassou:Fim
 Carlos_Mendes:3:19:Aluno:Notas:(...):Passou:Fim
 ```
+This example can be found in `rede_notas.txt`.
