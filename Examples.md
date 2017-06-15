@@ -1,9 +1,7 @@
 # Examples
 You can use some of our example networks to test everything out.
-* [`rede_pecas.txt`](https://github.com/p3rsephone/SO-Project/wiki/Examples#industrial-parts-control)
-* [`rede_notas.txt`](https://github.com/p3rsephone/SO-Project/wiki/Examples#grades-processing)
 
-## Industrial parts control
+## Industrial parts control  - Aka [rede_pecas.txt](https://github.com/p3rsephone/SO-Project/blob/master/rede_pecas.txt)
 We imagined a factory that makes certain parts which have to be in a specific size interval. It can have up to 3% defective parts, and if the number gets any higher the machines have to stop so that they can be put under maintenance. If there are 10 defected parts in a row (which shouldn't normally happen), the machines also get shutdown.
 Actual network:
 ```
@@ -64,7 +62,7 @@ Example of a `log.txt`:
 325:1:300:350:id:11:accepted
 ```
 
-## Grades processing
+## Grades processing - Aka [rede_notas.txt](https://github.com/p3rsephone/SO-Project/blob/master/rede_notas.txt)
 We considered juniors of our own degree. We wanted to automatically process the students' grades, separating them by class. So our network will separate the inputs by class, indicating if a student had a passing grade (`Passou`) or not (`NaoPassou`). We also calculate a total average of the grades. 
 Actual network:
 ```
